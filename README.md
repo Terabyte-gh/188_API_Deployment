@@ -15,3 +15,6 @@
 
 ## DELETE
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef7f8824-deae-4064-bb80-1a5d76f820b0" />
+
+## VERCEL DASHBOARD LINK WITH API KOMIK
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/84b7f810-dce5-4dda-9cd3-543d536d892c" />
